@@ -26,15 +26,18 @@ Para visualizar o projeto localmente, siga as instruções abaixo:
 ### Passos
 
 1. Clone o repositório:
-	```bash
-   git clone https://github.com/seu-usuario/seu-repositorio.git
-```
+   ```bash
+   git clone https://github.com/karolsfassel/portifolio.git
+   ```
+
+````
 2. Abra o projeto no Visual Studio Code:
    ```bash
-   code seu-repositorio
-```
+   code portfolio
+````
+
 3. No VSCode, abra um arquivo HTML do projeto (ex: `index.html`).
-4. Clique com o botão direito no editor e selecione **"Open with Live Server"**.  
+4. Clique com o botão direito no editor e selecione **"Open with Live Server"**.
    - Alternativamente, você pode iniciar o **Live Server** através da barra de status do VSCode.
 
 Isso abrirá o site em seu navegador padrão, e você poderá visualizar e testar as alterações em tempo real.
@@ -43,7 +46,7 @@ Isso abrirá o site em seu navegador padrão, e você poderá visualizar e testa
 
 Este site está disponível publicamente através do **GitHub Pages**. Você pode acessar a versão online pelo link abaixo:
 
-- [Portfólio Pessoal](https://seu-usuario.github.io/seu-repositorio)
+- [Portfólio Pessoal](https://karolsfassel.github.io/portfolio)
 
 ## Contribuindo
 
